@@ -1,0 +1,49 @@
+.settings-area{
+    width: 100%;
+    padding-left: 40px;
+}
+
+.info-area{
+    margin-left: 20px;
+}
+
+.name-text{
+    font-size: 25px;
+    color: #8410a8;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.edit-container{
+    display: flex;
+    justify-content: right;
+}
+
+.edit-button{
+    background-color: #14d2cf;
+    border-radius: 5px;
+    color: #010404;
+    font-size: 20px;
+    min-width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+    margin-right: 20px;
+    border: none;
+}
+
+.form-button-spacing{
+    margin-right: 20px;
+}
+
+.personal-info{
+    display: flex;
+}
+
+.error-text{
+    color: #8410a8;
+}

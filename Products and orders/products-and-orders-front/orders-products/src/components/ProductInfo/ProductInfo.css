@@ -1,0 +1,23 @@
+.product-area{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 85vh;
+}
+
+.header-text-1{
+    color: #8410a8;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.product-information{
+    background-color: #2c0c7e3d;
+    width: 400px;
+    padding: 30px;
+    min-height: 400px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

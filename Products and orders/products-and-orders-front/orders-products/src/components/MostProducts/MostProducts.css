@@ -1,0 +1,47 @@
+.graph-products-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    width: 100%;
+}
+
+.product-item {
+    background-color: #f1fefe0c;
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 20px;
+    min-height: 80px;
+    cursor: pointer;
+}
+
+.bought-products-container{
+    width: 100%;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.grid-area {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+    width: 100%;
+}
+
+.product-name{
+    font-size: 20px;
+    font-weight: 1000;
+}
+
+.product-item-details{
+    position: relative;
+    height: 100%;
+}
+
+.times-bought{
+    color: #8410a8;
+    margin-top: 20px;
+    position: absolute;
+    bottom: 0;
+}

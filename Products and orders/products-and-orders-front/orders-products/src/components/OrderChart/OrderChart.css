@@ -1,0 +1,30 @@
+.date-inputs{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.order-chart-area{
+    margin-top: 30px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.date-input{
+    background-color: #010404;
+    color: #14d2cf;
+    font-family: "Sansation", sans-serif;
+    border: none;
+    border: #14d2cf 2px solid;
+    margin-right: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.date-text{
+    color: #8410a8;
+    font-size: 25px;
+    margin-bottom: 10px;
+}

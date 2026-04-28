@@ -1,0 +1,15 @@
+.product-form{
+    background-color: #2c0c7e44;
+    width: 600px;
+    height: 700px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-actions{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
